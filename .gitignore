@@ -39,3 +39,42 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.vercel/
+.env
+.env.*
+!.env.example
+*.log
+*.db
+*.sqlite
+*.sqlite3
+data/revue-photos-lutteurs/
+
+# Sauvegardes locales
+*.backup
+*.backup-*
+*.bak
+*.bak-*
+*.backup-*.tsx
+
+# Fichiers temporaires CNL
+.cnl-*.py
+audit.json
+
+# Client Prisma généré automatiquement pendant le build
+/generated/
+
+# Outils et documentation locale des assistants IA
+.agents/
+.claude/
+.windsurf/
+skills-lock.json
+
+# Anciennes sauvegardes locales Prisma
+prisma/schema.prisma.pre-*
+prisma/schema.prisma.sauvegarde
+*.sauvegarde

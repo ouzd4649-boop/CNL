@@ -1,0 +1,145 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Lutteur {
+  id        String   @id @default(cuid())
+  nom String @unique
+  prenom    String?
+  surnom    String?
+  region    String?
+  poids     Float?
+  photo     String?
+  points    Int      @default(0)
+
+statut       String  @default("A_CONFIRMER")
+verification Boolean @default(false)
+source       String?
+  ecurieId  String?
+  ecurie    Ecurie?  @relation(fields: [ecurieId], references: [id])
+
+  combatsCommeLutteur1 Combat[] @relation("CombatLutteur1")
+  combatsCommeLutteur2 Combat[] @relation("CombatLutteur2")
+  combatsGagnes        Combat[] @relation("CombatVainqueur")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  historiques HistoriqueLutteur[]
+}
+
+model Combat {
+  id          String   @id @default(cuid())
+  date        DateTime
+  lieu        String?
+
+  lutteur1Id  String
+  lutteur2Id  String
+  vainqueurId String?
+
+  lutteur1    Lutteur  @relation("CombatLutteur1", fields: [lutteur1Id], references: [id])
+  lutteur2    Lutteur  @relation("CombatLutteur2", fields: [lutteur2Id], references: [id])
+  vainqueur   Lutteur? @relation("CombatVainqueur", fields: [vainqueurId], references: [id])
+
+  resultat    String?
+  evenement   String?
+  promoteur   String?
+  diffuseur   String?
+  sourceNom   String?
+  sourceUrl   String?
+  statut      String   @default("PROGRAMME")
+  resultatValide Boolean @default(false)
+  dateAnnonce DateTime?
+  derniereVerification DateTime?
+  createdAt   DateTime @default(now())
+}
+
+model Ecurie {
+  id        String   @id @default(cuid())
+  nom       String
+  region    String?
+  adresse   String?
+  telephone String?
+
+  lutteurs  Lutteur[]
+
+  createdAt DateTime @default(now())
+}
+
+model Utilisateur {
+  id          String   @id @default(cuid())
+  nom         String
+  email       String   @unique
+  motDePasse  String
+  role        String   @default("UTILISATEUR")
+  actif       Boolean  @default(true)
+  createdAt   DateTime @default(now())
+  historiques HistoriqueLutteur[]
+  sessions    AdminSession[]
+  evenementsSecurite JournalSecurite[]
+}
+
+model HistoriqueLutteur {
+  id                String   @id @default(cuid())
+  lutteurId         String
+  administrateurId  String
+  action            String
+  avant             String?
+  apres             String
+  createdAt         DateTime @default(now())
+
+  lutteur           Lutteur     @relation(fields: [lutteurId], references: [id], onDelete: Cascade)
+  administrateur    Utilisateur @relation(fields: [administrateurId], references: [id], onDelete: Restrict)
+
+  @@index([lutteurId])
+  @@index([administrateurId])
+  @@index([createdAt])
+}
+
+model LoginRateLimit {
+  key         String   @id
+  attempts    Int      @default(0)
+  windowStart DateTime @default(now())
+  blockedUntil DateTime?
+  updatedAt   DateTime @updatedAt
+
+  @@index([blockedUntil])
+  @@index([updatedAt])
+}
+
+
+model AdminSession {
+  id        String   @id @default(cuid())
+  tokenHash String   @unique
+  userId    String
+  expiresAt DateTime
+  revokedAt DateTime?
+  createdAt DateTime @default(now())
+
+  user Utilisateur @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([expiresAt])
+  @@index([revokedAt])
+}
+
+
+model JournalSecurite {
+  id               String   @id @default(cuid())
+  adminId          String?
+  identifiantHash  String?
+  action           String
+  resultat         String
+  details          String?
+  createdAt        DateTime @default(now())
+
+  administrateur Utilisateur? @relation(fields: [adminId], references: [id], onDelete: SetNull)
+
+  @@index([adminId, createdAt])
+  @@index([action, createdAt])
+  @@index([createdAt])
+}
