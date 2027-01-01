@@ -122,12 +122,12 @@ export default function ClassementClient({
               alt="Deux lutteurs sénégalais en position de combat"
               className="h-12 w-20 rounded-lg object-cover object-center"
 />
-            <div>
-              <div className="text-3xl font-black italic tracking-tight text-[#e4c35c]">
-                CNLS <span className="text-white">🇸🇳</span>
-              </div>
-              <p className="text-[10px] font-bold tracking-widest">
-                CLASSEMENT NATIONAL DES LUTTEURS SÉNÉGALAIS
+            <div className="min-w-0 max-w-[300px] leading-tight">
+              <p className="text-xs font-black uppercase tracking-wide text-[#e4c35c] sm:text-sm md:text-base">
+                CLASSEMENT NATIONAL
+              </p>
+              <p className="text-xs font-black uppercase tracking-wide text-white sm:text-sm md:text-base">
+                DES LUTTEURS SÉNÉGALAIS <span aria-hidden="true">🇸🇳</span>
               </p>
             </div>
           </Link>
@@ -211,7 +211,7 @@ export default function ClassementClient({
               <div className="flex items-center justify-between">
                 <span className="text-3xl" aria-hidden="true">♟</span>
                 <span className="rounded-full bg-white/15 px-2 py-1 text-[10px] font-bold uppercase tracking-wider">
-                  Annuaire CNLS
+                  Annuaire national
                 </span>
               </div>
               <div>
@@ -387,7 +387,7 @@ export default function ClassementClient({
           <div className="grid gap-5 md:grid-cols-2">
             <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
               <div className="mb-4 flex items-center justify-between">
-                <h2 className="text-xl font-black">▣ Actualités CNLS</h2>
+                <h2 className="text-xl font-black">▣ Actualités nationales</h2>
                 <span className="text-xs text-gray-400">Informations</span>
               </div>
               <figure className="overflow-hidden rounded-xl bg-[#f4f5ef]">
@@ -405,7 +405,7 @@ export default function ClassementClient({
                     Toubab Dialaw · Avril 2026 · Photographie d'illustration
                   </p>
                   <p className="mt-2 text-sm text-gray-600">
-                    Les annonces officielles CNLS seront publiées après vérification.
+                    Les annonces officielles du Classement National des Lutteurs Sénégalais seront publiées après vérification.
                   </p>
                 </figcaption>
               </figure>
@@ -423,7 +423,7 @@ export default function ClassementClient({
                 <div className="p-4">
                   <p className="font-black">Suivi des compétitions</p>
                   <p className="mt-1 text-sm text-gray-600">
-                    Aucun combat enregistré dans la base CNLS pour le moment.
+                    Aucun combat enregistré dans la base du Classement National des Lutteurs Sénégalais pour le moment.
                     Les résultats seront affichés après saisie et validation.
                   </p>
                   <p className="mt-2 text-xs text-gray-500">
@@ -562,15 +562,19 @@ export default function ClassementClient({
       <footer id="apropos" className="mt-8 bg-[#06291e] text-white">
         <div className="mx-auto grid max-w-[1600px] gap-8 px-6 py-8 md:grid-cols-3">
           <div>
-            <p className="flex items-center gap-3 text-4xl font-black italic text-[#e4c35c]">
+            <p className="flex items-center gap-3 text-lg font-black uppercase leading-tight tracking-wide text-[#e4c35c] md:text-xl">
               <img
                 src="/images/cnl-deux-lutteurs-corrige-final.png"
                 alt="Deux lutteurs sénégalais"
-                className="h-10 w-16 rounded-lg object-cover"
+                className="h-10 w-16 shrink-0 rounded-lg object-cover"
               />
-              CNLS 🇸🇳
+              <span>
+                CLASSEMENT NATIONAL
+                <br />
+                DES LUTTEURS SÉNÉGALAIS 🇸🇳
+              </span>
             </p>
-            <p className="mt-2 text-sm">Classement National des Lutteurs Sénégalais</p>
+            <p className="mt-2 text-sm">La référence nationale de la lutte sénégalaise.</p>
           </div>
           <div>
             <p className="font-bold text-[#e4c35c]">La référence de la lutte sénégalaise</p>
@@ -593,7 +597,7 @@ export default function ClassementClient({
           </div>
         </div>
         <div className="border-t border-white/20 px-5 py-4 text-center text-xs text-gray-300">
-          🇸🇳 CNLS – Classement National des Lutteurs Sénégalais © 2026. Tous droits réservés.
+          🇸🇳 CLASSEMENT NATIONAL DES LUTTEURS SÉNÉGALAIS © 2027. Tous droits réservés.
         </div>
       </footer>
     
