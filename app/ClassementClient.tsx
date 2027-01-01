@@ -117,11 +117,12 @@ export default function ClassementClient({
       <header className="sticky top-0 z-30 border-b border-[#c9ad5c]/30 bg-[#06291e] text-white shadow-lg">
         <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-4 px-5 py-3">
           <Link href="/" className="flex items-center gap-3">
-            <img
-              src="/images/cnl-deux-lutteurs-corrige-final.png"
-              alt="Deux lutteurs sénégalais en position de combat"
-              className="h-12 w-20 rounded-lg object-cover object-center"
-/>
+            <span
+              aria-hidden="true"
+              className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#dfbd62]/60 bg-[#0b3b2b] text-2xl"
+            >
+              🇸🇳
+            </span>
             <div className="min-w-0 max-w-[300px] leading-tight">
               <p className="text-xs font-black uppercase tracking-wide text-[#e4c35c] sm:text-sm md:text-base">
                 CLASSEMENT NATIONAL
@@ -563,11 +564,12 @@ export default function ClassementClient({
         <div className="mx-auto grid max-w-[1600px] gap-8 px-6 py-8 md:grid-cols-3">
           <div>
             <p className="flex items-center gap-3 text-lg font-black uppercase leading-tight tracking-wide text-[#e4c35c] md:text-xl">
-              <img
-                src="/images/cnl-deux-lutteurs-corrige-final.png"
-                alt="Deux lutteurs sénégalais"
-                className="h-10 w-16 shrink-0 rounded-lg object-cover"
-              />
+              <span
+                aria-hidden="true"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#dfbd62]/60 bg-[#0b3b2b] text-xl"
+              >
+                🇸🇳
+              </span>
               <span>
                 CLASSEMENT NATIONAL
                 <br />
