@@ -38,7 +38,7 @@ export default async function GestionEcuries({
       <header className="bg-[#123b30] p-6 text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4">
           <div>
-            <p className="text-3xl font-black text-[#dfbd62]">CNL</p>
+            <p className="text-3xl font-black text-[#dfbd62]">CNLS</p>
             <p className="text-xs tracking-widest">
               ADMINISTRATION DES ÉCURIES
             </p>
@@ -56,7 +56,7 @@ export default async function GestionEcuries({
       <section className="mx-auto max-w-6xl space-y-8 px-5 py-10">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-[#987321]">
-            Gestion du CNL
+            Gestion du CNLS
           </p>
           <h1 className="mt-2 text-3xl font-black">
             Gestion des écuries

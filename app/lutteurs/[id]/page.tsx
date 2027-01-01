@@ -100,7 +100,7 @@ export default async function ProfilLutteur({
       <header className="bg-[#06291e] text-white shadow-lg">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-5">
           <Link href="/" className="text-3xl font-black italic text-[#dfbd62]">
-            CNL 🇸🇳
+            CNLS 🇸🇳
           </Link>
           <Link
             href="/"
@@ -141,7 +141,7 @@ export default async function ProfilLutteur({
 
               <div>
                 <p className="text-sm font-black uppercase tracking-[0.25em] text-[#dfbd62]">
-                  Fiche individuelle CNL
+                  Fiche individuelle CNLS
                 </p>
 
                 <h1 className="mt-4 text-3xl font-black md:text-5xl">
@@ -356,7 +356,7 @@ export default async function ProfilLutteur({
             Traçabilité du dossier
           </p>
           <h2 className="mt-2 text-2xl font-black">
-            Historique du profil CNL
+            Historique du profil CNLS
           </h2>
           <p className="mt-2 text-sm text-gray-500">
             Créations, modifications et transferts enregistrés par l'administration.
@@ -408,7 +408,7 @@ export default async function ProfilLutteur({
         {/* FIABILITÉ */}
         <section className="mt-7 rounded-2xl border border-[#dfbd62]/40 bg-[#fffdf6] p-6">
           <h2 className="text-xl font-black text-[#123b30]">
-            Vérification et fiabilité CNL
+            Vérification et fiabilité CNLS
           </h2>
           <span className={`mt-4 inline-flex rounded-full px-4 py-2 text-xs font-black ${
             verifie
@@ -419,7 +419,7 @@ export default async function ProfilLutteur({
           </span>
           <p className="mt-4 text-sm leading-6 text-gray-600">
             Les statistiques sportives sont calculées uniquement à partir des
-            résultats validés dans le système CNL.
+            résultats validés dans le système CNLS.
           </p>
         </section>
 
@@ -427,7 +427,7 @@ export default async function ProfilLutteur({
 
       <footer className="mt-10 bg-[#06291e] p-6 text-center text-sm text-white">
         <p className="font-black text-[#dfbd62]">
-          CNL 🇸🇳 – Classement National des Lutteurs
+          CNLS 🇸🇳 – Classement National des Lutteurs Sénégalais
         </p>
         <p className="mt-2 text-gray-300">
           Transparence · Performance · Excellence

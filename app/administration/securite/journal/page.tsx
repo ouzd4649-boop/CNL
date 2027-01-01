@@ -57,7 +57,7 @@ export default async function JournalSecurite() {
       <header className="bg-[#123b30] p-6 text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4">
           <div>
-            <p className="text-3xl font-black text-[#dfbd62]">CNL</p>
+            <p className="text-3xl font-black text-[#dfbd62]">CNLS</p>
             <p className="text-xs tracking-widest">JOURNAL DE SÉCURITÉ</p>
           </div>
 

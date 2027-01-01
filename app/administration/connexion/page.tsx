@@ -13,7 +13,7 @@ export default async function ConnexionAdministration({
     <main className="flex min-h-screen items-center justify-center bg-[#f1f2ed] px-5">
       <div className="w-full max-w-md rounded-2xl bg-white p-8 shadow-xl">
         <div className="mb-8 text-center">
-          <p className="text-5xl font-black italic text-[#b18b36]">CNL 🇸🇳</p>
+          <p className="text-5xl font-black italic text-[#b18b36]">CNLS 🇸🇳</p>
           <h1 className="mt-4 text-2xl font-black text-[#123b30]">
             Administration
           </h1>
@@ -83,7 +83,7 @@ export default async function ConnexionAdministration({
           href="/"
           className="mt-6 block text-center text-sm text-[#8b6b2d] hover:underline"
         >
-          ← Retour au site CNL
+          ← Retour au site CNLS
         </a>
       </div>
     </main>

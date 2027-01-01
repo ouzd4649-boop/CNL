@@ -64,7 +64,7 @@ export default async function Administration() {
       <header className="bg-[#123b30] p-6 text-white">
         <div className="mx-auto flex max-w-6xl items-center justify-between gap-4">
           <div>
-            <p className="text-3xl font-black text-[#dfbd62]">CNL</p>
+            <p className="text-3xl font-black text-[#dfbd62]">CNLS</p>
             <p className="text-xs tracking-widest">ESPACE ADMINISTRATION</p>
           </div>
 
@@ -114,7 +114,7 @@ export default async function Administration() {
         </h1>
 
         <p className="mt-2 text-gray-600">
-          Gestion des données officielles du Classement National des Lutteurs.
+          Gestion des données officielles du Classement National des Lutteurs Sénégalais.
         </p>
 
         <div className="mt-8 grid grid-cols-2 gap-4 lg:grid-cols-4">
@@ -136,7 +136,7 @@ export default async function Administration() {
         </div>
 
         <h2 className="mt-10 text-xl font-black">
-          Gestion du CNL
+          Gestion du CNLS
         </h2>
 
         <div className="mt-4 grid gap-4 md:grid-cols-2 lg:grid-cols-3">

@@ -124,10 +124,10 @@ export default function ClassementClient({
 />
             <div>
               <div className="text-3xl font-black italic tracking-tight text-[#e4c35c]">
-                CNL <span className="text-white">🇸🇳</span>
+                CNLS <span className="text-white">🇸🇳</span>
               </div>
               <p className="text-[10px] font-bold tracking-widest">
-                CLASSEMENT NATIONAL DES LUTTEURS
+                CLASSEMENT NATIONAL DES LUTTEURS SÉNÉGALAIS
               </p>
             </div>
           </Link>
@@ -211,7 +211,7 @@ export default function ClassementClient({
               <div className="flex items-center justify-between">
                 <span className="text-3xl" aria-hidden="true">♟</span>
                 <span className="rounded-full bg-white/15 px-2 py-1 text-[10px] font-bold uppercase tracking-wider">
-                  Annuaire CNL
+                  Annuaire CNLS
                 </span>
               </div>
               <div>
@@ -387,7 +387,7 @@ export default function ClassementClient({
           <div className="grid gap-5 md:grid-cols-2">
             <div className="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
               <div className="mb-4 flex items-center justify-between">
-                <h2 className="text-xl font-black">▣ Actualités CNL</h2>
+                <h2 className="text-xl font-black">▣ Actualités CNLS</h2>
                 <span className="text-xs text-gray-400">Informations</span>
               </div>
               <figure className="overflow-hidden rounded-xl bg-[#f4f5ef]">
@@ -405,7 +405,7 @@ export default function ClassementClient({
                     Toubab Dialaw · Avril 2026 · Photographie d'illustration
                   </p>
                   <p className="mt-2 text-sm text-gray-600">
-                    Les annonces officielles CNL seront publiées après vérification.
+                    Les annonces officielles CNLS seront publiées après vérification.
                   </p>
                 </figcaption>
               </figure>
@@ -423,7 +423,7 @@ export default function ClassementClient({
                 <div className="p-4">
                   <p className="font-black">Suivi des compétitions</p>
                   <p className="mt-1 text-sm text-gray-600">
-                    Aucun combat enregistré dans la base CNL pour le moment.
+                    Aucun combat enregistré dans la base CNLS pour le moment.
                     Les résultats seront affichés après saisie et validation.
                   </p>
                   <p className="mt-2 text-xs text-gray-500">
@@ -568,9 +568,9 @@ export default function ClassementClient({
                 alt="Deux lutteurs sénégalais"
                 className="h-10 w-16 rounded-lg object-cover"
               />
-              CNL 🇸🇳
+              CNLS 🇸🇳
             </p>
-            <p className="mt-2 text-sm">Classement National des Lutteurs</p>
+            <p className="mt-2 text-sm">Classement National des Lutteurs Sénégalais</p>
           </div>
           <div>
             <p className="font-bold text-[#e4c35c]">La référence de la lutte sénégalaise</p>
@@ -593,7 +593,7 @@ export default function ClassementClient({
           </div>
         </div>
         <div className="border-t border-white/20 px-5 py-4 text-center text-xs text-gray-300">
-          🇸🇳 CNL – Classement National des Lutteurs © 2026. Tous droits réservés.
+          🇸🇳 CNLS – Classement National des Lutteurs Sénégalais © 2026. Tous droits réservés.
         </div>
       </footer>
     

@@ -84,7 +84,7 @@ export default async function HistoriqueAdministration() {
       <div className="flex flex-wrap items-center justify-between gap-4">
         <div>
           <p className="text-sm font-semibold uppercase tracking-widest text-yellow-600">
-            Administration CNL
+            Administration CNLS
           </p>
           <h1 className="mt-2 text-3xl font-bold text-gray-900">
             Historique des modifications

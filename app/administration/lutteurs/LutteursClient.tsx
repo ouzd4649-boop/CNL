@@ -318,7 +318,7 @@ export default function LutteursClient({
       <header className="bg-[#123b30] px-5 py-5 text-white">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3">
           <div>
-            <p className="text-3xl font-black text-[#dfbd62]">CNL</p>
+            <p className="text-3xl font-black text-[#dfbd62]">CNLS</p>
             <p className="text-xs tracking-widest">GESTION DES LUTTEURS</p>
           </div>
           <Link href="/administration" className="rounded-lg border border-[#dfbd62] px-4 py-3 text-sm font-bold text-[#dfbd62]">
@@ -330,7 +330,7 @@ export default function LutteursClient({
       <section className="mx-auto max-w-6xl px-5 py-8">
         <h1 className="text-3xl font-black">Gestion des lutteurs</h1>
         <p className="mt-2 text-gray-600">
-          Ajouter, rechercher, modifier et vérifier les fiches du CNL.
+          Ajouter, rechercher, modifier et vérifier les fiches du CNLS.
         </p>
 
         {message && (

@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CNL – Classement National des Lutteurs",
+  title: "CNLS – Classement National des Lutteurs Sénégalais",
   description: "Le portail numérique de la lutte sénégalaise : lutteurs, écuries, combats et informations vérifiées.",
 };
 
