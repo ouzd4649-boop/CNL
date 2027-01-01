@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "CNLS | Classement National des Lutteurs Sénégalais",
+  title: "Classement National des Lutteurs Sénégalais | Sénégal",
   description: "La plateforme nationale de référence pour consulter les lutteurs, les écuries, les combats et les classements de la lutte sénégalaise.",
-  applicationName: "CNLS",
+  applicationName: "Classement National des Lutteurs Sénégalais",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
